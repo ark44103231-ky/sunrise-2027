@@ -798,7 +798,7 @@
           .select()
           .single();
         if (error) {
-          showToast('저장에 실패했어요. 잠시 후 다시 시도해 주세요');
+          showToast('오류: ' + error.message);
           console.warn(error.message);
           return false;
         }
